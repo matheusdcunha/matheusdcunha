@@ -3,7 +3,7 @@
 
 - 🔭 I’m currently working on <br> **Begen**
 
-- 🌱 I’m currently learning <br>**Go** & **Software Architecture**.
+- 🌱 I’m currently learning <br>**Observability** & **Software Architecture**.
 
 - 📫 How to reach me <br>**matheusdcunha.dev@gmail.com**
 
